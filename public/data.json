@@ -1,0 +1,147 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Lego Classic Bricks",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.7,
+    "availableQuantity": 75,
+    "description": "The Lego Classic Bricks set is a timeless collection of colorful blocks that inspires open-ended creativity. With a wide range of shapes, colors, and sizes, kids can build houses, cars, animals, and imaginative worlds without limits. This set promotes hands-on learning, spatial awareness, and fine motor skills. Parents appreciate that it encourages teamwork and creativity, while children love how every build is unique. Perfect for group play or solo projects, this Lego kit becomes a foundation for endless storytelling and exploration.",
+    "pictureURL": "https://i.ibb.co.com/LhtSLqyZ/1.jpg",
+    "subCategory": "Building Blocks"
+  },
+  {
+    "toyId": 2,
+    "toyName": "Monster Truck",
+    "sellerName": "ZoomToys BD",
+    "sellerEmail": "support@zoomtoysbd.com",
+    "price": 69.99,
+    "rating": 4.8,
+    "availableQuantity": 40,
+    "description": "This high-speed Remote Control Monster Truck is built for thrilling adventures both indoors and outdoors. It features durable rubber tires, shock absorption, and a powerful motor that can climb over rocks and rough terrain with ease. Kids love the realistic design and LED headlights that make night driving exciting. The rechargeable battery provides long-lasting fun, while the 2.4GHz controller ensures smooth, interference-free operation. Perfect for young car enthusiasts who love racing, stunts, and friendly competition with friends.",
+    "pictureURL": "https://i.ibb.co.com/93ffHThs/2.jpg",
+    "subCategory": "Remote Control Toys"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Wooden Train Set",
+    "sellerName": "PlayWorld Crafts",
+    "sellerEmail": "hello@playworldcrafts.com",
+    "price": 59.5,
+    "rating": 4.6,
+    "availableQuantity": 60,
+    "description": "The Wooden Train Set Deluxe Edition is a beautifully crafted toy designed to spark imagination and coordination in young children. Made from eco-friendly, non-toxic wood, the set includes magnetic trains, colorful tracks, bridges, and trees. Kids can design their own railway systems while improving problem-solving and fine motor skills. Its smooth finish and classic wooden style give it a nostalgic feel that parents adore. Ideal for toddlers and preschoolers, this train set combines creativity, education, and fun in one timeless package.",
+    "pictureURL": "https://i.ibb.co.com/nsrbqvV2/3.jpg",
+    "subCategory": "Wooden Toys"
+  },
+  {
+    "toyId": 4,
+    "toyName": "Barbie Dreamhouse Playset",
+    "sellerName": "DollHouse Paradise",
+    "sellerEmail": "info@dollhouseparadise.com",
+    "price": 129.99,
+    "rating": 4.9,
+    "availableQuantity": 25,
+    "description": "The Barbie Dreamhouse Playset is every child’s fantasy come true. Standing over 3 feet tall, it includes multiple floors, elevators, furniture, lighting, and sound effects. Kids can role-play endless stories — from cooking in the kitchen to hosting sleepovers in the bedroom or relaxing by the pool. With realistic accessories and interactive features, this playset helps children develop storytelling and social skills. Built with sturdy materials, it’s perfect for imaginative play sessions that can last for hours, alone or with friends.",
+    "pictureURL": "https://m.media-amazon.com/images/I/81KuJPqvSCL._AC_SL1500_.jpg",
+    "subCategory": "Dolls & Accessories"
+  },
+  {
+    "toyId": 5,
+    "toyName": "STEM Robotics Kit for Kids",
+    "sellerName": "EduTech Lab",
+    "sellerEmail": "contact@edutechlab.com",
+    "price": 89.0,
+    "rating": 4.85,
+    "availableQuantity": 50,
+    "description": "The STEM Robotics Kit introduces children to the world of coding, robotics, and engineering in a fun and hands-on way. With modular pieces, sensors, and motors, kids can build robots that move, light up, and respond to commands. The kit includes an easy-to-use mobile app for programming, making it perfect for beginners. It enhances logical thinking, problem-solving, and creativity while encouraging teamwork and experimentation. A great educational tool that bridges play and learning, empowering young innovators to explore technology from an early age.",
+    "pictureURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLlZeU21xu73hXUJ8VF8H8OqGdegBzxo17sA&s",
+    "subCategory": "STEM & Educational Toys"
+  },
+  {
+    "toyId": 6,
+    "toyName": "Action Hero Super Set",
+    "sellerName": "HeroPlay Toys",
+    "sellerEmail": "sales@heroplay.com",
+    "price": 39.99,
+    "rating": 4.5,
+    "availableQuantity": 90,
+    "description": "The Action Hero Super Set brings together a team of powerful heroes ready to save the world! Each figure has detailed armor, movable joints, and signature weapons that let kids recreate epic battles. The set includes multiple characters with interchangeable accessories for imaginative play. Built with durable, child-safe materials, these action figures withstand rough play while keeping their vibrant colors. Perfect for fans of superhero movies or imaginative adventures, this set encourages storytelling, teamwork, and creativity through endless role-play fun.",
+    "pictureURL": "https://png.pngtree.com/png-vector/20241119/ourmid/pngtree-assortment-of-superhero-action-figures-in-dynamic-costumes-perfect-for-collectors-png-image_14498883.png",
+    "subCategory": "Action Figures"
+  },
+  {
+    "toyId": 7,
+    "toyName": "Outdoor Camping Set",
+    "sellerName": "NatureFun BD",
+    "sellerEmail": "info@naturefunbd.com",
+    "price": 54.99,
+    "rating": 4.6,
+    "availableQuantity": 55,
+    "description": "Encourage your little explorer with the Outdoor Adventure Camping Set! Complete with a mini tent, flashlight, binoculars, compass, and play campfire, it provides kids with a safe and engaging way to learn about nature. This set promotes outdoor exploration, teamwork, and curiosity about the world. Made from durable and lightweight materials, everything packs neatly into a travel bag for easy storage. Whether playing in the backyard or at a park, this camping set transforms ordinary days into fun outdoor learning experiences.",
+    "pictureURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR674BL8yX5he7V85iG7r56mkc6zK4tqPO_Bg&s",
+    "subCategory": "Outdoor Toys"
+  },
+  {
+    "toyId": 8,
+    "toyName": "Musical Piano Mat",
+    "sellerName": "MelodyKids",
+    "sellerEmail": "support@melodykids.com",
+    "price": 42.5,
+    "rating": 4.7,
+    "availableQuantity": 70,
+    "description": "The Musical Piano Mat turns your floor into a fun musical playground! Kids can dance, jump, and press keys to create melodies using various instrument sounds like piano, violin, and guitar. Designed with soft, non-slip material, it’s safe for toddlers and easy to clean. The interactive mat helps develop rhythm, coordination, and an early appreciation for music. With adjustable volume and multiple play modes, children can experiment with music creation, dance routines, and even perform for family and friends.",
+    "pictureURL": "https://cdnx.jumpseller.com/criandos1/image/26631051/resize/540/540?1661532787",
+    "subCategory": "Musical Toys"
+  },
+  {
+    "toyId": 9,
+    "toyName": "Puzzle Cube Brain Teaser",
+    "sellerName": "SmartPlay Zone",
+    "sellerEmail": "contact@smartplayzone.com",
+    "price": 14.99,
+    "rating": 4.4,
+    "availableQuantity": 120,
+    "description": "The Puzzle Cube Brain Teaser challenges kids and adults alike to test their logic, patience, and memory skills. With bright colors and smooth-turning pieces, this 3D puzzle encourages focus and problem-solving. It’s lightweight and portable, making it perfect for travel or quiet playtime. Regular use can help improve spatial reasoning and hand-eye coordination while offering a fun mental workout. Whether you’re competing with friends or timing your best solve, this puzzle cube never gets boring.",
+    "pictureURL": "https://kubiyagames.com/cdn/shop/products/snake-cube-wooden-puzzle-brain-teaser.jpg?v=1643216139",
+    "subCategory": "Brain Games"
+  },
+  {
+    "toyId": 10,
+    "toyName": "Stuffed Elephant Plushie",
+    "sellerName": "SoftHug Toys",
+    "sellerEmail": "hello@softhug.com",
+    "price": 29.99,
+    "rating": 4.9,
+    "availableQuantity": 80,
+    "description": "The Stuffed Animal Elephant Plushie is the perfect cuddle companion for children of all ages. Made from ultra-soft, hypoallergenic fabric, it provides warmth and comfort during naps or bedtime. With its big floppy ears, cute embroidered smile, and gentle eyes, this plushie brings joy and calmness to kids. It also encourages empathy, nurturing behavior, and emotional bonding. Whether used as a bedtime buddy or room decoration, this adorable elephant becomes a cherished friend that offers endless hugs and comfort.",
+    "pictureURL": "https://png.pngtree.com/png-vector/20230426/ourmid/pngtree-3d-doll-elephant-png-image_6734346.png",
+    "subCategory": "Plush Toys"
+  },
+  {
+  "toyId": 11,
+  "toyName": "Magic Science Lab Kit",
+  "sellerName": "FutureGenius Toys",
+  "sellerEmail": "info@futuregenius.com",
+  "price": 64.99,
+  "rating": 4.75,
+  "availableQuantity": 45,
+  "description": "The Magic Science Lab Kit introduces kids to the wonders of chemistry and physics through fun, hands-on experiments. It includes colorful test tubes, beakers, safe chemicals, and step-by-step instructions for exciting reactions like color changes, fizzing volcanoes, and slime making. Perfect for curious minds, this kit promotes scientific thinking, observation skills, and safe experimentation. Ideal for budding scientists aged 7 and up.",
+  "pictureURL": "https://toysbendigo.com.au/cdn/shop/files/IMG-2465.jpg?v=1715315860",
+  "subCategory": "STEM & Educational Toys"
+},
+{
+  "toyId": 12,
+  "toyName": "Dinosaur Figurines",
+  "sellerName": "Prehistoric Playthings",
+  "sellerEmail": "support@prehistoricplay.com",
+  "price": 52.5,
+  "rating": 4.65,
+  "availableQuantity": 65,
+  "description": "This Interactive Dinosaur Figurines Set brings prehistoric creatures to life with realistic textures, movable limbs, and sound effects. Kids can create Jurassic adventures, learn dinosaur names, and engage in imaginative role-play. Made from durable, child-safe materials, this set encourages storytelling, historical curiosity, and hands-on fun. Perfect for playtime, educational activities, or collecting dinosaur lovers.",
+  "pictureURL": "https://m.media-amazon.com/images/I/71RQDp7E8ZL._AC_SL1000_.jpg",
+  "subCategory": "Action Figures"
+}
+
+]
