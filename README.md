@@ -70,3 +70,12 @@ KidzCart is a single-page React application that provides toy listings, authenti
 | **Additional** | React CountUp, React Intersection Observer |
 
 ---
+
+## 📦 Dependencies
+
+| Category           | Packages Used |
+|-------------------|----------------|
+| **Frontend**       | react, react-dom, react-router-dom, axios, react-icons, react-toastify, react-countup, react-intersection-observer, react-fast-marquee, swiper, aos |
+| **Styling**        | tailwindcss, daisyui |
+| **Authentication & Hosting** | firebase |
+| **Utilities**      | dotenv |
